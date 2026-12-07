@@ -1,7 +1,3 @@
-```
-
-latexresume.txt
-```
 \documentclass[letterpaper,11pt]{article}
 \setlength{\footskip}{4.08003pt}
 
@@ -95,11 +91,11 @@ latexresume.txt
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{AI \& Machine Learning}{: PyTorch, Transformers, LLM Training (GPT-2), Autograd Engines (Micrograd), Tokenization (BPE/tiktoken), CUDA Acceleration, Model Optimization, Google Colab GPU Workflows} \\
-     \textbf{Languages \& Core CS}{: Java (Core Java, OOPs, Collections, Multithreading), Python, JavaScript (ES6+), SQL, Data Structures \& Algorithms (LeetCode)} \\
-     \textbf{Backend \& System Design}{: Spring Boot, RESTful APIs, Microservices Architecture, Spring Data JPA, Hibernate, JWT Auth, High-Level \& Low-Level System Design} \\
-     \textbf{Frontend Development}{: React.js, Redux Toolkit, Axios, HTML5, CSS3, Bootstrap} \\
-     \textbf{Cloud \& DevOps}{: Docker, Red Hat OpenShift (ROSA), Kubernetes, GitLab CI/CD, WebSphere (WAS), Splunk} \\
+     \textbf{AI \& Machine Learning}{: PyTorch, Transformers, LLM Training (GPT-2), Autograd Engines (Micrograd), Tokenization (BPE/tiktoken), CUDA Acceleration, Model Optimization, Stockfish AI Engine, Google Colab GPU Workflows} \\
+     \textbf{Languages \& Core CS}{: Java (Core Java, OOPs, Collections, Multithreading), Python, JavaScript/TypeScript (ES6+), SQL, Data Structures \& Algorithms (LeetCode)} \\
+     \textbf{Backend \& System Design}{: Spring Boot, Node.js/Express, RESTful APIs, WebSockets (Socket.IO), Microservices Architecture, Spring Data JPA, Hibernate, JWT Auth, Orval, System Design} \\
+     \textbf{Frontend Development}{: React.js, TypeScript, Redux Toolkit, Axios, HTML5, CSS3, Bootstrap} \\
+     \textbf{Cloud \& DevOps}{: Docker, Red Hat OpenShift (ROSA), Kubernetes, Render, GitLab CI/CD, WebSphere (WAS), Splunk} \\
      \textbf{AI Tools \& Developer Workflows}{: Aider AI, Gemini API, GitHub Copilot, Model Inference Scripting, PyTorch Checkpoint Management} \\
      \textbf{Databases \& Tools}{: MySQL, PostgreSQL, Git, Postman, JUnit, Mockito}
     }}
@@ -131,6 +127,26 @@ latexresume.txt
             \resumeItem{Trained and optimized a \textbf{GPT-2 / Transformer language model} from scratch using \textbf{PyTorch}, implementing Multi-Head Self-Attention, Positional Encodings, and Layer Normalization.}
             \resumeItem{Configured custom PyTorch training loops on Google Colab using GPU acceleration to train on \textbf{5 shards of the FineWeb-Edu dataset} for \textbf{50 steps}.}
             \resumeItem{Engineered checkpoint state management (\textbf{.pt files}) and inference generation pipelines with Top-K sampling, dynamic context cropping, and \textbf{tiktoken} Byte-Pair Encoding (BPE) to sample generated text.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Real-Time Online Chess Platform with AI Integration} $|$ \emph{React, Express, Socket.IO, Stockfish Engine, Render} $|$ \href{https://chess-qct9.onrender.com/}{\underline{View Live}} $|$ \href{https://github.com/Vimalbharath/Chess/tree/feature/web-learn-hub}{\underline{GitHub Code}}}{}
+          \resumeItemListStart
+            \resumeItem{Architected a real-time multiplayer online chess application using \textbf{React} frontend and \textbf{Express} backend with \textbf{Socket.IO} bi-directional WebSocket communication.}
+            \resumeItem{Integrated an isolated \textbf{Stockfish AI engine} hosted as a standalone service on Render to enable single-player matches against configurable AI bot levels.}
+            \resumeItem{Engineered state synchronization for game rooms, board move validations, dynamic matchmaking, and real-time game status updates.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Multi-Tenant Tournament Management SaaS Platform} $|$ \emph{Spring Boot, React, TypeScript, Orval, OpenAPI, Render} $|$ \href{https://saasproject-1-dqjb.onrender.com/}{\underline{View Live}}}{}
+          \resumeItemListStart
+            \resumeItem{Engineered a multi-tenant SaaS application allowing organizations to register tenant accounts, organize custom tournaments, and maintain real-time match schedules and standings.}
+            \resumeItem{Developed robust \textbf{Spring Boot} REST services integrated with \textbf{Orval} and OpenAPI to auto-generate type-safe client APIs for a modern \textbf{React + TypeScript} frontend.}
+            \resumeItem{Implemented dynamic organization tenant creation, match result updates, and ongoing live leaderboard tracking deployed on Render.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
 

@@ -38,19 +38,19 @@ export default function App() {
       leetcode: "https://leetcode.com/Vi21rath"
     },
     skills: [
-      { category: "AI & Machine Learning", items: "PyTorch, Transformers, LLM Training (GPT-2), Autograd Engines (Micrograd), Tokenization (BPE/tiktoken), CUDA Acceleration, Model Optimization" },
-      { category: "Languages", items: "Java (Core Java, OOPs, Collections, Multithreading), Python, JavaScript (ES6+), SQL" },
-      { category: "Backend Development", items: "Spring Boot, RESTful APIs, Microservices Architecture, Spring Data JPA, Hibernate, JWT Auth, System Design" },
-      { category: "Frontend Development", items: "React.js, Redux Toolkit, Axios, HTML5, CSS3, Bootstrap" },
-      { category: "Cloud & DevOps", items: "Docker, Red Hat OpenShift (ROSA), Kubernetes, GitLab CI/CD, WebSphere (WAS), Splunk" },
-      { category: "AI Tools & Workflows", items: "Aider AI, Gemini 3.6 Flash API, GitHub Copilot, Model Inference Scripting" },
+      { category: "AI & Machine Learning", items: "PyTorch, Transformers, LLM Training (GPT-2), Autograd Engines (Micrograd), Tokenization (BPE/tiktoken), CUDA Acceleration, Model Optimization, Stockfish AI Engine" },
+      { category: "Languages", items: "Java (Core Java, OOPs, Collections, Multithreading), Python, JavaScript/TypeScript (ES6+), SQL" },
+      { category: "Backend Development", items: "Spring Boot, Node.js/Express, RESTful APIs, WebSockets (Socket.IO), Microservices Architecture, Spring Data JPA, Hibernate, JWT Auth, Orval, System Design" },
+      { category: "Frontend Development", items: "React.js, TypeScript, Redux Toolkit, Axios, HTML5, CSS3, Bootstrap" },
+      { category: "Cloud & DevOps", items: "Docker, Red Hat OpenShift (ROSA), Kubernetes, Render, GitLab CI/CD, WebSphere (WAS), Splunk" },
+      { category: "AI Tools & Workflows", items: "Aider AI, Gemini API, GitHub Copilot, Model Inference Scripting" },
       { category: "Databases & Tools", items: "MySQL, PostgreSQL, Git, Postman, JUnit, Mockito" }
     ],
     experience: [
       {
         company: "HTC Global Services",
         location: "Chennai, Tamil Nadu",
-        role: "Engineer",
+        role: "Software Development Engineer (SDE) - Full Stack",
         period: "Feb 2022 -- Present",
         highlights: [
           "Accelerated legacy monolith modernization by engineering Spring Boot microservices to replace legacy WebSphere (WAS) workflows, deploying containerized services on Red Hat OpenShift (ROSA) to enhance system scalability.",
@@ -74,36 +74,55 @@ export default function App() {
         ]
       },
       {
+        title: "Real-Time Online Chess Platform with AI Integration",
+        tech: "React, Express, Socket.IO, Stockfish Engine, Render",
+        live: "https://chess-qct9.onrender.com/",
+        github: "https://github.com/Vimalbharath/Chess/tree/feature/web-learn-hub",
+        details: [
+          "Architected a real-time multiplayer online chess application using React frontend and Express backend with Socket.IO bi-directional WebSocket communication.",
+          "Integrated an isolated Stockfish AI engine hosted as a standalone service on Render to enable single-player matches against configurable AI bot levels.",
+          "Engineered state synchronization for game rooms, board move validations, dynamic matchmaking, and real-time game status updates."
+        ]
+      },
+      {
+        title: "Multi-Tenant Tournament Management SaaS Platform",
+        tech: "Spring Boot, React, TypeScript, Orval, OpenAPI, Render",
+        live: "https://saasproject-1-dqjb.onrender.com/",
+        details: [
+          "Engineered a multi-tenant SaaS application allowing organizations to register tenant accounts, organize custom tournaments, and maintain real-time match schedules and standings.",
+          "Developed robust Spring Boot REST services integrated with Orval and OpenAPI to auto-generate type-safe client APIs for a modern React + TypeScript frontend.",
+          "Implemented dynamic organization tenant creation, match result updates, and ongoing live leaderboard tracking deployed on Render."
+        ]
+      },
+      {
         title: "AI-Powered Personal Portfolio Website",
-        tech: "React, Aider AI, Gemini 3.6 Flash API (Free Tier), Render",
+        tech: "React, Aider AI, Gemini API, Render",
         live: "https://aider-portfolio.onrender.com/",
         github: "https://github.com/Vimalbharath/Aider",
         details: [
-          "Architected and engineered a modern responsive portfolio using Aider AI coding assistant tool paired with Google Gemini 3.6 Flash API (Free Tier).",
-          "Leveraged command-line AI pair programming workflows for rapid component refactoring, UI styling, and automated code editing.",
-          "Deployed the application seamlessly on Render with continuous delivery integration from GitHub."
+          "Architected and deployed an interactive portfolio application utilizing Aider AI command-line workflows paired with LLM REST endpoints.",
+          "Leveraged AI-assisted pair programming paradigms to accelerate component refactoring, UI responsive layouts, and state management.",
+          "Configured continuous integration and continuous deployment (CI/CD) triggers on Render synced directly with GitHub repositories."
         ]
       },
       {
         title: "Full-Stack Expense Tracker Platform",
-        tech: "Spring Boot, React, MySQL, GitHub Copilot, REST API",
+        tech: "Spring Boot, React, MySQL, REST API",
         live: "https://tracker-frontend-8mvf.onrender.com/",
         github: "https://github.com/Vimalbharath/project3",
         details: [
-          "Architected a full-stack financial tracking application leveraging GitHub Copilot to accelerate backend service layer development and frontend component scaffolding.",
-          "Engineered a robust Spring Boot backend with Spring Data JPA and MySQL to persist transactional data, categorization models, and monthly budget limits.",
-          "Built an interactive dashboard in React.js featuring a dynamic monthly calendar view to visualize daily expenditure trends, category breakdowns, and financial analytics.",
-          "Optimized RESTful API endpoint execution times and handled client-side asynchronous data flows using Axios and deployed on Render platform."
+          "Engineered a full-stack financial tracking application leveraging Spring Boot backend services and dynamic React.js dashboards.",
+          "Integrated Spring Data JPA with MySQL to persist transactional data, category hierarchies, and monthly spending constraints.",
+          "Optimized asynchronous RESTful API requests via Axios and implemented dynamic calendar views to display daily expenditure trends."
         ]
       },
       {
         title: "Full-Stack Tournament Scoring Application",
         tech: "Spring Boot, React, MySQL, JWT, Redux",
         details: [
-          "Engineered a scalable RESTful backend using Spring Boot and Spring Data JPA following 3-tier Layered Architecture (Controller-Service-Repository).",
-          "Secured backend endpoints with Spring Security and stateless JWT authentication, implementing Role-Based Access Control (RBAC) to manage user permissions.",
-          "Developed an interactive dashboard in React utilizing Redux Toolkit for global state management and Axios interceptors for real-time score rendering.",
-          "Designed optimized MySQL database schemas with indexed primary/foreign keys to accelerate leaderboard query execution."
+          "Engineered a 3-tier RESTful architecture using Spring Boot and Spring Data JPA to process real-time tournament metrics.",
+          "Secured backend services using Spring Security and stateless JWT authentication with Role-Based Access Control (RBAC).",
+          "Built a dynamic React dashboard powered by Redux Toolkit for real-time global state management and leaderboard updates."
         ]
       },
       {
@@ -123,7 +142,7 @@ export default function App() {
         github: "https://gitlab.com/vimalbharath21/portfolio",
         details: [
           "Designed and deployed a responsive Single Page Application (SPA) showcasing full-stack projects and technical architecture.",
-          "Automated continuous deployment (CD) workflows using GitLab CI/CD pipelines for live hosting on Netlify."
+          "Automated continuous deployment (CD) workflows using GitLab CI/CD pipelines for live web delivery on Netlify."
         ]
       }
     ],
